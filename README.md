@@ -1,2 +1,1 @@
-# -JPEG
-JPEG
+
